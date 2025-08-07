@@ -1,0 +1,13 @@
+# Target labels
+ https_client
+# Source files and their labels
+C:/ncs/v2.9.0/nrf/samples/net/https_client/build/_sysbuild/sysbuild/images/CMakeFiles/https_client
+C:/ncs/v2.9.0/nrf/samples/net/https_client/build/_sysbuild/sysbuild/images/CMakeFiles/https_client.rule
+C:/ncs/v2.9.0/nrf/samples/net/https_client/build/_sysbuild/sysbuild/images/CMakeFiles/https_client-complete.rule
+C:/ncs/v2.9.0/nrf/samples/net/https_client/build/_sysbuild/sysbuild/images/https_client-prefix/src/https_client-stamp/https_client-build.rule
+C:/ncs/v2.9.0/nrf/samples/net/https_client/build/_sysbuild/sysbuild/images/https_client-prefix/src/https_client-stamp/https_client-configure.rule
+C:/ncs/v2.9.0/nrf/samples/net/https_client/build/_sysbuild/sysbuild/images/https_client-prefix/src/https_client-stamp/https_client-download.rule
+C:/ncs/v2.9.0/nrf/samples/net/https_client/build/_sysbuild/sysbuild/images/https_client-prefix/src/https_client-stamp/https_client-install.rule
+C:/ncs/v2.9.0/nrf/samples/net/https_client/build/_sysbuild/sysbuild/images/https_client-prefix/src/https_client-stamp/https_client-mkdir.rule
+C:/ncs/v2.9.0/nrf/samples/net/https_client/build/_sysbuild/sysbuild/images/https_client-prefix/src/https_client-stamp/https_client-patch.rule
+C:/ncs/v2.9.0/nrf/samples/net/https_client/build/_sysbuild/sysbuild/images/https_client-prefix/src/https_client-stamp/https_client-update.rule

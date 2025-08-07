@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/ncs/v2.9.0/nrf/samples/net/https_client/build/_sysbuild/sysbuild/images/CMakeFiles/https_client"
+		},
+		{
+			"file" : "C:/ncs/v2.9.0/nrf/samples/net/https_client/build/_sysbuild/sysbuild/images/CMakeFiles/https_client.rule"
+		},
+		{
+			"file" : "C:/ncs/v2.9.0/nrf/samples/net/https_client/build/_sysbuild/sysbuild/images/CMakeFiles/https_client-complete.rule"
+		},
+		{
+			"file" : "C:/ncs/v2.9.0/nrf/samples/net/https_client/build/_sysbuild/sysbuild/images/https_client-prefix/src/https_client-stamp/https_client-build.rule"
+		},
+		{
+			"file" : "C:/ncs/v2.9.0/nrf/samples/net/https_client/build/_sysbuild/sysbuild/images/https_client-prefix/src/https_client-stamp/https_client-configure.rule"
+		},
+		{
+			"file" : "C:/ncs/v2.9.0/nrf/samples/net/https_client/build/_sysbuild/sysbuild/images/https_client-prefix/src/https_client-stamp/https_client-download.rule"
+		},
+		{
+			"file" : "C:/ncs/v2.9.0/nrf/samples/net/https_client/build/_sysbuild/sysbuild/images/https_client-prefix/src/https_client-stamp/https_client-install.rule"
+		},
+		{
+			"file" : "C:/ncs/v2.9.0/nrf/samples/net/https_client/build/_sysbuild/sysbuild/images/https_client-prefix/src/https_client-stamp/https_client-mkdir.rule"
+		},
+		{
+			"file" : "C:/ncs/v2.9.0/nrf/samples/net/https_client/build/_sysbuild/sysbuild/images/https_client-prefix/src/https_client-stamp/https_client-patch.rule"
+		},
+		{
+			"file" : "C:/ncs/v2.9.0/nrf/samples/net/https_client/build/_sysbuild/sysbuild/images/https_client-prefix/src/https_client-stamp/https_client-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"https_client"
+		],
+		"name" : "https_client"
+	}
+}

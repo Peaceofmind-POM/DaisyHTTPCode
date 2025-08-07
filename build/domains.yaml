@@ -1,0 +1,7 @@
+default: https_client
+build_dir: C:/ncs/v2.9.0/nrf/samples/net/https_client/build
+domains:
+  - name: https_client
+    build_dir: C:/ncs/v2.9.0/nrf/samples/net/https_client/build/https_client
+flash_order:
+  - https_client

@@ -1,0 +1,92 @@
+ELF Header:
+  Magic:   7f 45 4c 46 01 01 01 00 00 00 00 00 00 00 00 00 
+  Class:                             ELF32
+  Data:                              2's complement, little endian
+  Version:                           1 (current)
+  OS/ABI:                            UNIX - System V
+  ABI Version:                       0
+  Type:                              EXEC (Executable file)
+  Machine:                           ARM
+  Version:                           0x1
+  Entry point address:               0xaa29
+  Start of program headers:          52 (bytes into file)
+  Start of section headers:          4101968 (bytes into file)
+  Flags:                             0x5000200, Version5 EABI, soft-float ABI
+  Size of this header:               52 (bytes)
+  Size of program headers:           32 (bytes)
+  Number of program headers:         7
+  Size of section headers:           40 (bytes)
+  Number of section headers:         44
+  Section header string table index: 43
+
+Section Headers:
+  [Nr] Name              Type            Addr     Off    Size   ES Flg Lk Inf Al
+  [ 0]                   NULL            00000000 000000 000000 00      0   0  0
+  [ 1] rom_start         PROGBITS        00008000 000120 000144 00 WAX  0   0  4
+  [ 2] text              PROGBITS        00008144 000264 017378 00  AX  0   0  4
+  [ 3] .ARM.exidx        ARM_EXIDX       0001f4bc 0175dc 000008 00  AL  2   0  4
+  [ 4] initlevel         PROGBITS        0001f4c4 0175e4 0000c8 00   A  0   0  4
+  [ 5] device_area       PROGBITS        0001f58c 0176ac 000064 00   A  0   0  4
+  [ 6] sw_isr_table      PROGBITS        0001f5f0 017710 000208 00  WA  0   0  4
+  [ 7] net_socket_r[...] PROGBITS        0001f7f8 017918 000020 00   A  0   0  4
+  [ 8] log_const_area    PROGBITS        0001f818 017938 0000e8 00   A  0   0  4
+  [ 9] log_backend_area  PROGBITS        0001f900 017a20 000010 00   A  0   0  4
+  [10] tbss              NOBITS          0001f910 017a30 000008 00 WAT  0   0  4
+  [11] rodata            PROGBITS        0001f910 017a30 002b20 00  WA  0   0 16
+  [12] .ramfunc          NOBITS          2000c568 01a550 000018 00  WA  0   0  1
+  [13] datas             PROGBITS        2000c580 01a550 000534 00  WA  0   0  8
+  [14] device_states     PROGBITS        2000cab4 01aa84 00000a 00  WA  0   0  1
+  [15] log_mpsc_pbu[...] PROGBITS        2000cac0 01aa90 000040 00  WA  0   0  4
+  [16] log_msg_ptr_area  PROGBITS        2000cb00 01aad0 000004 00  WA  0   0  4
+  [17] k_mem_slab_area   PROGBITS        2000cb04 01aad4 00001c 00  WA  0   0  4
+  [18] k_heap_area       PROGBITS        2000cb20 01aaf0 000028 00  WA  0   0  4
+  [19] k_mutex_area      PROGBITS        2000cb48 01ab18 00012c 00  WA  0   0  4
+  [20] k_msgq_area       PROGBITS        2000cc74 01ac44 000030 00  WA  0   0  4
+  [21] k_sem_area        PROGBITS        2000cca4 01ac74 000090 00  WA  0   0  4
+  [22] k_fifo_area       PROGBITS        2000cd34 01ad04 000018 00  WA  0   0  4
+  [23] net_buf_pool_area PROGBITS        2000cd4c 01ad1c 000058 00  WA  0   0  4
+  [24] net_if_area       PROGBITS        2000cda4 01ad74 000044 00  WA  0   0  4
+  [25] net_if_dev_area   PROGBITS        2000cde8 01adb8 000024 00  WA  0   0  4
+  [26] net_l2_area       PROGBITS        2000ce0c 01addc 000010 00   A  0   0  4
+  [27] conn_mgr_con[...] PROGBITS        2000ce1c 01adec 000018 00  WA  0   0  4
+  [28] bss               NOBITS          2000ce38 01ae08 004eec 00  WA  0   0  8
+  [29] noinit            NOBITS          20011d28 01ae08 00683c 00  WA  0   0  8
+  [30] .comment          PROGBITS        00000000 01ae08 000040 01  MS  0   0  1
+  [31] .debug_aranges    PROGBITS        00000000 01ae48 0047c0 00      0   0  8
+  [32] .debug_info       PROGBITS        00000000 01f608 252005 00      0   0  1
+  [33] .debug_abbrev     PROGBITS        00000000 27160d 027351 00      0   0  1
+  [34] .debug_line       PROGBITS        00000000 29895e 06c0bb 00      0   0  1
+  [35] .debug_frame      PROGBITS        00000000 304a1c 00cd70 00      0   0  4
+  [36] .debug_str        PROGBITS        00000000 31178c 01e3d2 01  MS  0   0  1
+  [37] .debug_loc        PROGBITS        00000000 32fb5e 082768 00      0   0  1
+  [38] .debug_ranges     PROGBITS        00000000 3b22c8 0138a8 00      0   0  8
+  [39] .ARM.attributes   ARM_ATTRIBUTES  00000000 3c5b70 000038 00      0   0  1
+  [40] .last_section     PROGBITS        00022cfc 01ae04 000004 00   A  0   0  1
+  [41] .symtab           SYMTAB          00000000 3c5ba8 0147e0 10     42 3305  4
+  [42] .strtab           STRTAB          00000000 3da388 00f1b4 00      0   0  1
+  [43] .shstrtab         STRTAB          00000000 3e953c 000213 00      0   0  1
+Key to Flags:
+  W (write), A (alloc), X (execute), M (merge), S (strings), I (info),
+  L (link order), O (extra OS processing required), G (group), T (TLS),
+  C (compressed), x (unknown), o (OS specific), E (exclude),
+  D (mbind), y (purecode), p (processor specific)
+
+Program Headers:
+  Type           Offset   VirtAddr   PhysAddr   FileSiz MemSiz  Flg Align
+  EXIDX          0x0175dc 0x0001f4bc 0x0001f4bc 0x00008 0x00008 R   0x4
+  LOAD           0x000120 0x00008000 0x00008000 0x1a430 0x1a430 RWE 0x10
+  LOAD           0x000000 0x2000c568 0x00022430 0x00000 0x00018 RW  0x1
+  LOAD           0x01a550 0x2000c580 0x00022448 0x008b4 0x008b4 RW  0x8
+  LOAD           0x01ae04 0x00022cfc 0x00022cfc 0x00004 0x00004 R   0x1
+  LOAD           0x000000 0x2000ce38 0x2000ce38 0x00000 0x0b72c RW  0x8
+  TLS            0x017a30 0x0001f910 0x0001f910 0x00000 0x00008 R   0x4
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     .ARM.exidx 
+   01     rom_start text .ARM.exidx initlevel device_area sw_isr_table net_socket_register_area log_const_area log_backend_area rodata 
+   02     .ramfunc 
+   03     datas device_states log_mpsc_pbuf_area log_msg_ptr_area k_mem_slab_area k_heap_area k_mutex_area k_msgq_area k_sem_area k_fifo_area net_buf_pool_area net_if_area net_if_dev_area net_l2_area conn_mgr_conn_binding_area 
+   04     .last_section 
+   05     bss noinit 
+   06     tbss 
